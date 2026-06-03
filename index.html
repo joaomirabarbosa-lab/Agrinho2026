@@ -3,68 +3,109 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Agrinho - Tecnologia no Campo</title>
-    <link rel="stylesheet" href="styles.css">
+    <title>Agro Forte - João Pedro de Mira Barbosa</title>
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <header>
-        <h1>🚜 Tecnologia Agrícola Inteligente</h1>
-        <p>Soluções inovadoras para o futuro do agronegócio</p>
-    </header>
 
-    <main>
-        <section class="content">
+    <!-- Tela de entrada -->
+    <div id="intro-screen">
+        <h1>Agro Forte</h1>
+        <p>Conscientizando sobre solo, campo e sustentabilidade</p>
+    </div>
 
-            <!-- Reservatório de Água -->
-            <div class="card">
-                <div class="card-content">
-                    <h2>💧 Reservatórios de Água</h2>
-                    <p class="description">
-                        Os reservatórios são estruturas fundamentais para armazenar água de forma eficiente e sustentável. 
-                        Eles captam água de <strong>rios próximos</strong> que se enchem durante as chuvas, além da água da chuva diretamente.
-                    </p>
-                    <h3>Como funciona a captação:</h3>
-                    <ul>
-                        <li>Durante o período de chuvas, os rios próximos transbordam ou aumentam seu volume.</li>
-                        <li>Canais ou tubulações conectam o rio ao reservatório, permitindo que a água seja direcionada para dentro.</li>
-                        <li>Sistemas de filtragem evitam que sujeira e sedimentos entrem no reservatório.</li>
-                        <li>A água da chuva também é coletada através de calhas e condutores instalados ao redor do reservatório.</li>
-                        <li>Sensores monitoram o nível da água para evitar transbordamento ou falta de estoque.</li>
-                    </ul>
-                    <p class="highlight">
-                        Esse sistema garante um suprimento constante de água mesmo em períodos de seca.
-                    </p>
+    <!-- Conteúdo principal -->
+    <div id="main-content" style="display:none;">
+        <header>
+            <h1>🌱 Agropecuária e Sustentabilidade</h1>
+            <p>Projeto Educativo - Criador: João Pedro de Mira Barbosa</p>
+        </header>
+
+        <!-- Navegação por abas -->
+        <nav>
+            <button class="aba active" onclick="abrirAba('inicio')">Início</button>
+            <button class="aba" onclick="abrirAba('problemas')">Problemas do Campo</button>
+            <button class="aba" onclick="abrirAba('solucoes')">Soluções</button>
+            <button class="aba" onclick="abrirAba('curiosidades')">Curiosidades</button>
+            <button class="aba" onclick="abrirAba('recursos')">Recursos</button>
+            <button class="aba" onclick="abrirAba('jogo')">Mini Jogo</button>
+        </nav>
+
+        <main>
+            <!-- INÍCIO -->
+            <section id="inicio" class="conteudo active">
+                <h2>O Campo e Sua Importância</h2>
+                <p>O campo é a base da nossa vida! Tudo que consumimos, vestimos ou utilizamos tem relação com a agropecuária. Sem o campo, não teríamos alimentos frescos, fibras naturais ou recursos essenciais para nossa sobrevivência.</p>
+                <p>Além de produzir alimentos, o campo movimenta a economia, gera empregos e fortalece comunidades rurais. Porém, os desafios são enormes: erosão, desmatamento, poluição e mudanças climáticas ameaçam a produtividade e a sustentabilidade.</p>
+                <p>Este projeto busca apresentar soluções que protejam o solo, aumentem a produtividade e preservem o meio ambiente, mostrando como é possível conciliar tecnologia, agricultura e responsabilidade ambiental.</p>
+            </section>
+
+            <!-- PROBLEMAS -->
+            <section id="problemas" class="conteudo">
+                <h2>Desafios do Campo Atual</h2>
+                <p>O solo está sob constante pressão. A erosão remove nutrientes vitais, tornando o campo improdutivo. O desmatamento destrói habitats e aumenta a poluição. A escassez de água afeta plantações e animais, e o uso excessivo de produtos químicos prejudica a saúde do ecossistema.</p>
+                <h3>Erosão do Solo</h3>
+                <p>Quando a camada superficial do solo é perdida pela chuva ou vento, plantas não crescem e a produtividade cai. Sem árvores e cobertura vegetal, o solo se desgasta rapidamente.</p>
+                <h3>Desmatamento</h3>
+                <p>A retirada da vegetação nativa destrói a biodiversidade, prejudica rios e nascentes e aumenta a vulnerabilidade a erosões.</p>
+                <h3>Escassez de Água</h3>
+                <p>As mudanças climáticas e o desperdício hídrico podem causar longos períodos de seca, prejudicando a produção e aumentando os custos agrícolas.</p>
+                <h3>Uso Excessivo de Produtos Químicos</h3>
+                <p>Quando fertilizantes e defensivos não são usados corretamente, contaminam solo e rios, afetando a saúde e a biodiversidade local.</p>
+            </section>
+
+            <!-- SOLUÇÕES -->
+            <section id="solucoes" class="conteudo">
+                <h2>Como Melhorar e Preservar o Campo</h2>
+                <ol>
+                    <li><strong>Diagnóstico:</strong> Avaliar solo, vegetação e erosão para planejar ações corretivas.</li>
+                    <li><strong>Controle da água:</strong> Construir curvas de nível, terraços e sistemas de drenagem.</li>
+                    <li><strong>Cobertura vegetal:</strong> Plantas que protegem o solo da chuva e do vento, mantendo nutrientes e umidade.</li>
+                    <li><strong>Recuperação de áreas degradadas:</strong> Reflorestamento e recomposição da vegetação nativa.</li>
+                    <li><strong>Práticas agrícolas sustentáveis:</strong> Rotação de culturas, plantio direto, compostagem e uso consciente da água.</li>
+                    <li><strong>Educação ambiental:</strong> Conscientizar produtores, estudantes e comunidades sobre preservação.</li>
+                </ol>
+            </section>
+
+            <!-- CURIOSIDADES -->
+            <section id="curiosidades" class="conteudo">
+                <h2>Curiosidades sobre o Solo</h2>
+                <ul>
+                    <li>O solo abriga mais organismos vivos do que a superfície visível.</li>
+                    <li>Um hectare de solo fértil pode armazenar toneladas de nutrientes.</li>
+                    <li>Práticas sustentáveis aumentam a fertilidade sem produtos químicos.</li>
+                </ul>
+            </section>
+
+            <!-- RECURSOS -->
+            <section id="recursos" class="conteudo">
+                <h2>Recursos e Links Úteis</h2>
+                <ul>
+                    <li><a href="https://www.embrapa.br" target="_blank">EMBRAPA - Pesquisas e tecnologias</a></li>
+                    <li><a href="https://www.senar.org.br" target="_blank">SENAR - Cursos e capacitações</a></li>
+                    <li><a href="https://www.gov.br/agricultura" target="_blank">Ministério da Agricultura</a></li>
+                    <li><a href="https://www.wwf.org.br" target="_blank">WWF Brasil - Sustentabilidade</a></li>
+                </ul>
+            </section>
+
+            <!-- MINI JOGO -->
+            <section id="jogo" class="conteudo">
+                <h2>Mini Jogo: Desafio do Solo</h2>
+                <p>Teste seus conhecimentos sobre erosão, solo e práticas sustentáveis!</p>
+                <div id="quiz">
+                    <p id="pergunta"></p>
+                    <div id="opcoes"></div>
+                    <button id="proximo" onclick="proximoNivel()" style="display:none;">Próximo Nível</button>
+                    <p id="resultado"></p>
                 </div>
-            </div>
+            </section>
 
-            <!-- Drone Agrícola -->
-            <div class="card">
-                <div class="card-content">
-                    <h2>🚁 Drone Agrícola com Reservatório</h2>
-                    <p class="description">
-                        O drone é uma ferramenta de alta tecnologia que utiliza a água armazenada no reservatório para realizar aplicações precisas nas lavouras.
-                    </p>
-                    <h3>Como o reservatório recarrega o drone:</h3>
-                    <ul>
-                        <li>O drone pousa em uma base de recarga próxima ao reservatório.</li>
-                        <li>Uma bomba elétrica puxa a água do reservatório através de mangueiras.</li>
-                        <li>O tanque do drone (geralmente com capacidade de 10 a 30 litros) é preenchido automaticamente.</li>
-                        <li>Sistemas inteligentes controlam a quantidade exata de água necessária para cada voo.</li>
-                        <li>Após o abastecimento, o drone decola novamente para regar ou aplicar defensivos nas plantações com precisão.</li>
-                    </ul>
-                    <p class="highlight">
-                        Essa integração entre reservatório e drone reduz o desperdício de água, economiza tempo e aumenta a eficiência da irrigação.
-                    </p>
-                </div>
-            </div>
+        </main>
 
-        </section>
-    </main>
-
-    <footer>
-        <p>Trabalho Agrinho - Programação • João</p>
-        <button id="backToTop" class="back-to-top">↑ Voltar ao Topo</button>
-    </footer>
+        <footer>
+            <p>Projeto criado por João Pedro de Mira Barbosa | Agro Forte 2026 🌱</p>
+        </footer>
+    </div>
 
     <script src="script.js"></script>
 </body>
